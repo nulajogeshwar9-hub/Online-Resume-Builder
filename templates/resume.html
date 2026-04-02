@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="resume">
+
+<h1>{{ personal.name }}</h1>
+<p>{{ personal.email }} | {{ personal.phone }}</p>
+<p>{{ personal.linkedin }} | {{ personal.github }}</p>
+
+<h2>Education</h2>
+<p>10th: {{ education.tenth_school }} - {{ education.tenth_marks }}</p>
+<p>Inter: {{ education.inter_college }} - {{ education.inter_marks }}</p>
+<p>B.Tech: {{ education.btech_college }} - {{ education.btech_cgpa }}</p>
+
+<h2>Experience</h2>
+<p>{{ experience.internships }}</p>
+<p>{{ experience.achievements }}</p>
+
+<h2>Projects</h2>
+<p>{{ projects.projects }}</p>
+
+<h2>Skills</h2>
+<p>{{ projects.skills }}</p>
+
+</div>
+
+<button onclick="window.print()">Download PDF</button>
+
+</body>
+</html>

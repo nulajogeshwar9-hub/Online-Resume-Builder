@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<form action="/step3" method="POST" class="form">
+
+<h2>Education</h2>
+
+<h3>10th</h3>
+<input name="tenth_school" placeholder="School Name">
+<input name="tenth_marks" placeholder="Percentage">
+
+<h3>Intermediate</h3>
+<input name="inter_college" placeholder="College">
+<input name="inter_marks" placeholder="Percentage">
+
+<h3>B.Tech</h3>
+<input name="btech_college" placeholder="College">
+<input name="btech_cgpa" placeholder="CGPA">
+
+<button>Next</button>
+
+</form>
+
+{% endblock %}

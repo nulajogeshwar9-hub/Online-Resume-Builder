@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<form action="/resume" method="POST" class="form">
+
+<h2>Projects & Skills</h2>
+
+<textarea name="projects" placeholder="Projects"></textarea>
+<textarea name="skills" placeholder="Skills"></textarea>
+
+<button>Generate Resume</button>
+
+</form>
+
+{% endblock %}

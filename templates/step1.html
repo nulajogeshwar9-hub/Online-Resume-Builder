@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<form action="/step2" method="POST" class="form">
+
+<h2>Personal Info</h2>
+
+<input name="name" placeholder="Full Name" required>
+<input name="email" placeholder="Email">
+<input name="phone" placeholder="Phone">
+<input name="linkedin" placeholder="LinkedIn URL">
+<input name="github" placeholder="GitHub URL">
+
+<button>Next</button>
+
+</form>
+
+{% endblock %}
